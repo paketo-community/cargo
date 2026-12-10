@@ -8,7 +8,7 @@ require (
 	github.com/mattn/go-shellwords v1.0.17
 	github.com/onsi/gomega v1.44.0
 	github.com/paketo-buildpacks/libpak v1.73.0
-	github.com/paketo-buildpacks/source-removal v1.0.50
+	github.com/paketo-buildpacks/source-removal v1.0.51
 	github.com/sclevine/spec v1.4.0
 	github.com/stretchr/testify v1.12.1
 )
@@ -25,7 +25,7 @@ require (
 	github.com/stretchr/objx v0.8.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
